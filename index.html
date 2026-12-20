@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortalTab (2-Window Edition)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="portalLeft" class="portal-edge left"></div>
+  <div id="portalRight" class="portal-edge right"></div>
+
+  <div class="hud">
+    <div class="hud-header">
+      <span>PortalTab</span>
+      <span id="statusBadge" class="status-badge">
+        <span class="status-dot"></span>
+        <span id="statusText">Solo</span>
+      </span>
+    </div>
+    <div class="hud-row">
+      <span>Window ID</span>
+      <span id="winId">---</span>
+    </div>
+    <div class="hud-row">
+      <span>Portal Side</span>
+      <span id="portalSide">None</span>
+    </div>
+    <div class="hud-row">
+      <span>Ball State</span>
+      <span id="ballState">Active</span>
+    </div>
+    <div class="hud-actions">
+      <button id="resetBtn">Reset / Spawn Ball</button>
+    </div>
+  </div>
+
+  <div class="hint">Open a 2nd browser window side-by-side • Click &amp; drag to flick the ball</div>
+  <canvas id="canvas"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
